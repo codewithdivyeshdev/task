@@ -4,5 +4,11 @@
     "name": "Test",
     "email": "test@gmail.com",
     "password": "Test@123H0##h"
+  },
+  {
+    "id": 2,
+    "name": "Divyesh",
+    "email": "divyesh@example.com",
+    "password": "Password@123"
   }
 ]
