@@ -8,7 +8,10 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 
 const usersFile = path.join(__dirname, 'users.json');
-
+app.use((req,res,next)=>{
+    console.log("hello from middleware");
+    next();
+});
 if (!fs.existsSync(usersFile)) {
     fs.writeFileSync(usersFile, '[]', 'utf-8');
 }
